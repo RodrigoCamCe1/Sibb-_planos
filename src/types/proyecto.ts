@@ -11,6 +11,7 @@ export type Proyecto = {
   modelo_url: string
   renders_urls: string[]
   planos_urls: string[]
+  amenities: string[]
   es_publico: boolean
   created_at: string
 }

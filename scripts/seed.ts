@@ -41,6 +41,7 @@ async function main() {
       modelo_url: publicUrlData.publicUrl,
       renders_urls: [] as string[],
       planos_urls: [] as string[],
+      amenities: ['Piscina', 'Gimnasio', 'Seguridad 24h'],
       es_publico: true,
     },
     { onConflict: 'slug' }

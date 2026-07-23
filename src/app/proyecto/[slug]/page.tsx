@@ -43,6 +43,20 @@ export default async function ProyectoPage({
               Contactar por WhatsApp
             </a>
           )}
+          {proyecto.contacto_email && (
+            <a
+              href={`mailto:${proyecto.contacto_email}`}
+              className="mt-4 ml-2 inline-block rounded bg-blue-600 px-4 py-2 text-white"
+            >
+              Contactar por email
+            </a>
+          )}
+          <h2 className="mt-4 font-semibold">Amenities</h2>
+          <ul className="mt-2 space-y-1 text-sm">
+            {proyecto.amenities.map((amenity) => (
+              <li key={amenity}>{amenity}</li>
+            ))}
+          </ul>
         </div>
         <div>
           <h2 className="font-semibold">Renders</h2>
